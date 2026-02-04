@@ -1,1 +1,4 @@
 # odin-recipes
+This project is a basic recipe web page designed to showcase a collection of recipes in a clear and structured format. The goal of the project is to practice building a simple website from scratch while focusing on clean layout, readability, and proper content organization.
+
+By completing this project, I will have demonstrated foundational web development skills including writing semantic HTML, structuring web pages effectively, linking multiple pages together, and following best practices for formatting text, images, and lists. This project also reinforces the importance of planning page structure and creating user-friendly content for the web.
